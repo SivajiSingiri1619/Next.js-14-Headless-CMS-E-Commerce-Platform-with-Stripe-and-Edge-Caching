@@ -1,0 +1,9 @@
+{
+  "name": "NovaMart",
+  "short_name": "NovaMart",
+  "description": "Premium E-Commerce Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#010313",
+  "theme_color": "#6366f1"
+}
